@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme { --color-marinho: #0e2a4d; --color-latao: #a87b2f; --color-papel: #f3f5f8;
+  --font-sans: "Source Sans 3 Variable", system-ui, sans-serif; --font-serif: "Source Serif 4 Variable", Georgia, serif; }
+body { background: var(--color-papel); color: #1e293b; }
+:focus-visible { outline: 3px solid var(--color-latao); outline-offset: 2px; }
